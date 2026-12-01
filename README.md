@@ -2,8 +2,8 @@
 
 {
   "schema": "evona-signals/v1",
-  "scan_date": "2026-11-29",
-  "generated_at": "2026-11-29T08:35:39Z",
+  "scan_date": "2026-12-01",
+  "generated_at": "2026-12-01T08:34:48Z",
   "source": "EVONA daily signals scan (incl. EVONA Space Intel + client watchlist)",
   "signals": [
     {
@@ -16,6 +16,19 @@
       "detail": "~126 permanent layoffs · Kennedy Space Center / Merritt Island, FL · WARN notice; Alabama-based NASA contractor (NASA reclaiming KSC operations). Effective ~1 Dec 2026.",
       "source": "warntracker.com",
       "url": "https://www.warntracker.com/layoff/aetos-systems-2026-12-01"
+    },
+    {
+      "id": "scan-20261201-e-01",
+      "type": "exec",
+      "company": "Karman Space & Defense",
+      "date": "30 Nov 2026",
+      "dateISO": "2026-11-30",
+      "role": "COO position eliminated (org restructure)",
+      "detail": "Karman eliminated its COO role (8-K, 30 Nov 2026). Jonathan Beaudoin — COO -> President, Hypersonics & Strategic Missile Defense and SVP, Advanced Programs & Engineering, reporting to CEO Jon Rambeau. Reorg names focus execs: Sarah Kane (Space & Launch), Chris Stessing (Tactical Missiles & Integrated Defense), Sid Charbonnet (Maritime Defense).",
+      "source": "sec.gov",
+      "url": "https://www.sec.gov/Archives/edgar/data/2040127/000119312526482208/krmn-20261130.htm",
+      "client": "Karman Space & Defense",
+      "tier": "C"
     },
     {
       "id": "cj-zeno-power|senior-principal-systems-engineer-contractor|us",
@@ -5417,45 +5430,6 @@
       "lead": "General Catalyst and Andreessen Horowitz",
       "source": "payloadspace.com",
       "url": "https://payloadspace.com"
-    },
-    {
-      "id": "sig-f-54",
-      "type": "funding",
-      "company": "WindBorne Systems",
-      "round": "Series B",
-      "amount": "$37M",
-      "amtUSD": 37,
-      "date": "Aug 2026",
-      "dateISO": "2026-08-01",
-      "lead": "Khosla Ventures, Galvanize",
-      "source": "thenextweb.com",
-      "url": "https://thenextweb.com"
-    },
-    {
-      "id": "sig-f-14",
-      "type": "funding",
-      "company": "Ursa Major Technologies",
-      "round": "SPAC merger PIPE",
-      "amount": "$350M",
-      "amtUSD": 350,
-      "date": "Aug 2026",
-      "dateISO": "2026-08-01",
-      "lead": "Bleichroeder Acquisition Corp. III (SPAC)",
-      "source": "forgeglobal.com",
-      "url": "https://forgeglobal.com"
-    },
-    {
-      "id": "sig-f-115",
-      "type": "funding",
-      "company": "Starlab Space",
-      "round": "Strategic investment",
-      "amount": "Undisclosed",
-      "amtUSD": null,
-      "date": "Aug 2026",
-      "dateISO": "2026-08-01",
-      "lead": "Global Venture Management",
-      "source": "starlab-space.com",
-      "url": "https://starlab-space.com"
     }
   ]
 }
